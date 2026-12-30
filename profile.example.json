@@ -1,0 +1,9 @@
+{
+  "name":"Alex Demo", "email":"alex@example.invalid", "phone":"555-0100",
+  "major":"Data Science", "graduation":"2027-12", "degree":"Master",
+  "authorized":"unknown", "sponsorship":"unknown", "school":"Example University",
+  "city":"Seattle", "state":"WA",
+  "education":"Example University | Master of Data Science | December 2027",
+  "experience":"Volunteer Research Assistant\n• Built a Python and SQL pipeline for sales data analysis.\n• Tested regression models on synthetic data.",
+  "skills":"Tools: Python, SQL, Excel"
+}

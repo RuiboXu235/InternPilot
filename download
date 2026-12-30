@@ -1,0 +1,11 @@
+private/
+.venv/
+*.db*
+*.xlsx
+*.pdf
+*.docx
+*.eml
+.env*
+__pycache__/
+.streamlit/secrets.toml
+backup-*/

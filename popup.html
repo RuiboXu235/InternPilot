@@ -1,0 +1,7 @@
+<!doctype html><html lang="zh"><meta charset="UTF-8"><style>
+body{width:355px;padding:16px;color:#102e40;font:14px/1.5 system-ui}h2{margin:0 0 6px}input[type=text],button{width:100%;padding:10px;box-sizing:border-box;border-radius:6px;border:1px solid #b4c8ca}button{background:#006d65;color:white;margin:10px 0;cursor:pointer}label{display:block;padding:6px 0;overflow-wrap:anywhere}#msg{white-space:pre-wrap;color:#844211}#title{font-weight:600}small{color:#526579}
+</style><h2>InternPilot / 04</h2><small>在 Dashboard 核准岗位，粘贴本次配对码。只在允许的页面使用。</small>
+<input id="key" type="text" autocomplete="off" placeholder="15 分钟内有效"><button id="scan">预览当前页 · 不写入</button>
+<div id="title"></div><div id="msg"></div><div id="fields"></div>
+<section hidden id="confirm"><label><input type="checkbox" id="ok"> 本人已处理未知、授权和资格问题，确认页面与岗位相符、网站允许，且同意将勾选项传给网站。</label><button id="fill">填写勾选项 · 不提交</button></section>
+<script src="popup.js"></script></html>

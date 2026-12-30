@@ -1,0 +1,7 @@
+{
+ "manifest_version":3,"name":"InternPilot · 申请助手","version":"4.0.0",
+ "description":"仅在本人核准后，为当前招聘表单填写已确认的资料。",
+ "permissions":["activeTab","scripting"],
+ "host_permissions":["http://127.0.0.1/*"],
+ "action":{"default_popup":"popup.html","default_title":"InternPilot"}
+}
